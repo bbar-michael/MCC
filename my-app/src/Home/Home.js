@@ -282,7 +282,6 @@ export const Home = () => {
 
                 {selectedProduct.hasVariants && (
                   <>
-                    {/* Size Selection */}
                     <div className="variant-group">
                       <label className="variant-label">Select Size</label>
                       <div className="variant-options">
@@ -298,7 +297,6 @@ export const Home = () => {
                       </div>
                     </div>
 
-                    {/* Color Selection */}
                     <div className="variant-group">
                       <label className="variant-label">Select Color</label>
                       <div className="variant-options">

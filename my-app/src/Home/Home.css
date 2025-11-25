@@ -20,7 +20,6 @@ body, html, #root {
   margin: 0 auto;
 }
 
-/* Cart Button */
 .cart-btn {
   position: fixed;
   top: 20px;
@@ -55,7 +54,6 @@ body, html, #root {
   font-weight: 700;
 }
 
-/* Featured Section */
 .featured-section {
   background: white;
   border-radius: 24px;
@@ -78,7 +76,6 @@ body, html, #root {
   }
 }
 
-/* Carousel */
 .carousel-container {
   position: relative;
   height: 400px;
@@ -161,7 +158,6 @@ body, html, #root {
   width: 32px;
 }
 
-/* Featured Info */
 .featured-info {
   display: flex;
   flex-direction: column;
@@ -221,7 +217,6 @@ body, html, #root {
   background: #f8fafc;
 }
 
-/* Shop Section */
 .shop-section {
   margin-bottom: 60px;
 }
@@ -239,7 +234,6 @@ body, html, #root {
   gap: 24px;
 }
 
-/* Product Card */
 .product-card {
   background: white;
   border-radius: 16px;
@@ -353,7 +347,6 @@ body, html, #root {
   background: #10b981 !important;
 }
 
-/* Modal */
 .modal-overlay {
   position: fixed;
   inset: 0;
